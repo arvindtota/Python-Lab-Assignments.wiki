@@ -64,4 +64,5 @@ The source code and output for this scenario can be observed from the screenshot
 ### The students enrolled in different courses are: {'Vivek', 'Rahul', 'Smaran', 'Avinash'}
 
 ### This is all about lab assignment 1.
-### Thank you for reading, hope you have a good one # :)
+### Thank you for reading, hope you have a good one
+# :)
