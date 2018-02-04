@@ -2,7 +2,7 @@
 
 ## In this assignment we were asked to write the programs on the following scenarios:
 
-### 1)Password Validation:
+## 1)Password Validation:
 ### The below screenshot shows the password validation code for the given scenario.
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/pvc.PNG)
 
@@ -19,7 +19,7 @@
 
 ### If the user enters a password as per the instructions given then "Password entered is valid" will be prompted.
 
-### 2)Finding middle word, longest word and reverse of each word in a given sentence:
+## 2)Finding middle word, longest word and reverse of each word in a given sentence:
 ### From the screenshot below the code and the output can be observed, the application asks the  user to enter a sentence.
 ### Here the user entered 
 "welcome to python class"
@@ -31,7 +31,7 @@
 ### The longest word in the given sentence is: welcome
 ### The reverse of each word in the given sentence is: emoclew ot nohtyp ssalc
 
-### 3) Sum of three triplets in a list is equal to zero:
+## 3) Sum of three triplets in a list is equal to zero:
 ### The source code for this scenario can be observed from the below screenshot.
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/stc.PNG)
@@ -50,7 +50,7 @@ When the user enters a list numbers in which the sum of triplets is not equal (h
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/ston.PNG)
 
-### 4)List of students who are enrolled in common and different courses:
+## 4)List of students who are enrolled in common and different courses:
 The source code and output for this scenario can be observed from the screenshot below
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/comm.PNG)
@@ -63,5 +63,5 @@ The output of the application is
 The students enrolled in common courses are: {'Arvind', 'Hari'}
 The students enrolled in different courses are: {'Vivek', 'Rahul', 'Smaran', 'Avinash'}
 
-###This is all about lab assignment 1.
-###Thank you for reading, hope you have a good one #:)
+### This is all about lab assignment 1.
+### Thank you for reading, hope you have a good one # :)
