@@ -41,7 +41,7 @@
 ### The application asks the user to enter the number of elements the user wants to insert in the list.
 ### And then the user is asked to insert each number into the list.
 ### Here the numbers entered are 1, 6, -4, 2, -2, 10
-### And the system displays the output as "The triplet whose sum is equal to zero in the given list is (-4, -2, 6)" which #### can be observed from the below screenshot
+### And the system displays the output as "The triplet whose sum is equal to zero in the given list is (-4, -2, 6)" which ### can be observed from the below screenshot
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/sto.PNG)
 
