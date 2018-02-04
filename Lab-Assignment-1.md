@@ -38,15 +38,15 @@
 
 ### The output for this scenario has two cases:
 ### Case 1:
-The application asks the user to enter the number of elements the user wants to insert in the list.
-And then the user is asked to insert each number into the list.
-Here the numbers entered are 1, 6, -4, 2, -2, 10
-And the system displays the output as "The triplet whose sum is equal to zero in the given list is (-4, -2, 6)" which can be observed from the below screenshot
+### The application asks the user to enter the number of elements the user wants to insert in the list.
+### And then the user is asked to insert each number into the list.
+### Here the numbers entered are 1, 6, -4, 2, -2, 10
+### And the system displays the output as "The triplet whose sum is equal to zero in the given list is (-4, -2, 6)" which #### can be observed from the below screenshot
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/sto.PNG)
 
 ### Case 2:
-When the user enters a list numbers in which the sum of triplets is not equal (here [1,2,3]), then the application displays the output as "There are no triplets whose sum is equal to zero", which can be observed from the below screenshot
+### When the user enters a list numbers in which the sum of triplets is not equal (here [1,2,3]), then the application displays the output as "There are no triplets whose sum is equal to zero", which can be observed from the below screenshot
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/ston.PNG)
 
@@ -55,13 +55,13 @@ The source code and output for this scenario can be observed from the screenshot
 
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%201/Documentation/comm.PNG)
 
-From the above screenshot it can be observed that:
-1)The students enrolled in Python course are: "Arvind", "Hari", "Rahul", "Avinash", "Smaran"
-2)The students enrolled in Web Application course are: "Arvind", "Hari", "Rahul", "Avinash", "Smaran"
+### From the above screenshot it can be observed that:
+### 1)The students enrolled in Python course are: "Arvind", "Hari", "Rahul", "Avinash", "Smaran"
+### 2)The students enrolled in Web Application course are: "Arvind", "Hari", "Rahul", "Avinash", "Smaran"
 
-The output of the application is 
-The students enrolled in common courses are: {'Arvind', 'Hari'}
-The students enrolled in different courses are: {'Vivek', 'Rahul', 'Smaran', 'Avinash'}
+### The output of the application is 
+### The students enrolled in common courses are: {'Arvind', 'Hari'}
+### The students enrolled in different courses are: {'Vivek', 'Rahul', 'Smaran', 'Avinash'}
 
 ### This is all about lab assignment 1.
 ### Thank you for reading, hope you have a good one # :)
