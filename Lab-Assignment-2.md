@@ -1,3 +1,12 @@
+## Author: Arvind Tota
+
+## Objectives: Design programs for the given tasks using python 3.0
+
+## Features:
+1. Search the books available in the price range given by the user.
+2. Display contact details based on name, phone number, and edit the contact details.
+3. Library management system
+4. To find the most frequent number from the list of 15 randomly generated integers ranging from 0 tp 20.
 
 ## Task 1:
 In this task we were asked to design a program to find out the available books in a given price range.
@@ -42,3 +51,16 @@ In this task we were asked to create a program to generate 15 random integers in
 ## Output:
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/out4.PNG)
 The above screenshot displays 15 random variables with in the range 0-20 and displays the most frequent integer in the given list which is 14.
+
+## Configuration:
+1. Python 3.0
+2. Pycharm IDE
+3. Inbuilt python libraries like numpy.
+
+Limitations:
+1. Task 4 takes more time to execute the output.
+2. Task 1 and 2 are challenging but they get trickier if the input has more values.
+
+References:
+www.stackoverflow.com
+www.w3resource.com
