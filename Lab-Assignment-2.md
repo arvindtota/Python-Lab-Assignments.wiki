@@ -5,7 +5,7 @@ In this task we were asked to design a program to find out the available books i
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/code1.PNG)
 ## Output:
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/out1a.PNG)
-The above output shows the books with are available for the price range 10-100.
+The above output shows the books which are available for the price range 10-100.
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/output1b.PNG)
 The output screenshot above shows that there are no books available for the price range 70-100.
 
