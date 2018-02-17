@@ -57,10 +57,10 @@ The above screenshot displays 15 random variables with in the range 0-20 and dis
 2. Pycharm IDE
 3. Inbuilt python libraries like numpy.
 
-Limitations:
+## Limitations:
 1. Task 4 takes more time to execute the output.
 2. Task 1 and 2 are challenging but they get trickier if the input has more values.
 
-References:
-www.stackoverflow.com
-www.w3resource.com
+## References:
+* www.stackoverflow.com
+* www.w3resource.com
