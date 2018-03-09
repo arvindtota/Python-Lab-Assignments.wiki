@@ -16,7 +16,7 @@ In this task we were asked to make a prediction of our imagination by taking a d
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/one-c.PNG)
 
 ## Output:
-https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/one-o.PNG
+![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/one-o.PNG)
 
 From the above output screenshot it can be observed that the application predicts if the weather would be hot, cold or normal.
 
@@ -64,4 +64,7 @@ Inbuilt python libraries like numpy.
 2. Accuracy of K cannot be predicted exactly as accuracy of 'k' increases from k=10 to k=15, but it decreases from k=10 to k=25 to k=50.
 
 ## References:
-
+1. Reference for task 1: https://nicholastsmith.wordpress.com/2016/02/13/wine-classification-using-linear-discriminant-analysis-with-python-and-scikit-learn/
+2. Data set for task 1: https://archive.ics.uci.edu/ml/datasets.html
+3. Text for Bigram task: https://en.wikipedia.org/wiki/Stephen_Hawking
+4. www.stackoverflow.com
