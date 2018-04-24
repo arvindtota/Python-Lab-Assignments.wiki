@@ -75,9 +75,11 @@ Accuracy and Loss values:
 # TensorBoard:
 
 Main Graph:
+
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%202/Documentation/maingraph.PNG)
 
-Auxiliary Nodes:;
+Auxiliary Nodes:
+
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%202/Documentation/auxi.PNG)
 
 # Conclusion:
