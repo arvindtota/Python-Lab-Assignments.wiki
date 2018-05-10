@@ -57,9 +57,9 @@ step = 100
 ***
 # Output:
 ## CNN:
-![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%203/Documentation/CNN%20out.PNG)
+![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%203/Documentation/cnn%20out.PNG)
 ## LSTM:
-![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%203/Documentation/LSTM%20out.PNG)
+![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%203/Documentation/LSTM%20Out.PNG)
 ## RNN:
 ![](https://github.com/arvindtota/Python-Lab-Assignments/blob/master/Deep%20Learning/Lab%20Assignment%203/Documentation/RNN%20out.PNG)
 
