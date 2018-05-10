@@ -1,5 +1,5 @@
-[Source](https://github.com/arvindtota/Python-Lab-Assignments/tree/master/Deep%20Learning/ICP%207/Source)
-[Documentation](https://github.com/arvindtota/Python-Lab-Assignments/tree/master/Deep%20Learning/ICP%207/Documentation)
+* [Source](https://github.com/arvindtota/Python-Lab-Assignments/tree/master/Deep%20Learning/ICP%207/Source)
+* [Documentation](https://github.com/arvindtota/Python-Lab-Assignments/tree/master/Deep%20Learning/ICP%207/Documentation)
 
 ***
 # Cartpole:
