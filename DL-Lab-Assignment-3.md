@@ -65,4 +65,4 @@ step = 100
 
 ***
 # Conclusion:
-By comparison of the output it can be observed that CNN has the highest accuracy, followed by LSTM and then RNN.
+By comparison of the output it can be observed that CNN has the highest accuracy, followed by RNN and then LSTM.
